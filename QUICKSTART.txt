@@ -1,0 +1,78 @@
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║       🎨 AI MERMAID DIAGRAM GENERATOR - QUICK START 🎨        ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+📖 HOW TO RUN:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ⭐ FIRST TIME (Smart Setup):
+     1. Double-click: RUN.vbs
+     2. Wait for automatic setup (installs requirements)
+     3. Browser opens automatically
+     4. Start creating diagrams!
+
+  🚀 NEXT TIMES (Quick Start):
+     1. Double-click: START.vbs
+     2. Wait ~30 seconds
+     3. Browser opens automatically
+
+  🛑 To Stop: Double-click STOP.vbs
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ FEATURES:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✅ Runs completely offline (no internet needed)
+  ✅ Local AI model (Qwen2.5-7B)
+  ✅ Beautiful modern UI
+  ✅ Download as PNG or SVG
+  ✅ Copy Mermaid code to clipboard
+  ✅ Background mode (no CMD windows)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📝 EXAMPLE PROMPTS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  • "Create a flowchart for user login with email and password"
+  • "Draw a sequence diagram for API request-response"
+  • "Make a class diagram for an e-commerce system"
+  • "Create a diagram showing database relationships"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 TROUBLESHOOTING:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Problem: Nothing happens when I double-click START.vbs
+  Solution: Make sure Python and Node.js are installed
+
+  Problem: Browser shows "Cannot connect"
+  Solution: Wait 30 seconds for backend to load the AI model
+
+  Problem: Diagram shows "Syntax error"
+  Solution: Try regenerating with a clearer prompt
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🌐 PORTS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Backend:  http://localhost:5555
+  Frontend: http://localhost:3333
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 IMPORTANT FILES:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  START.vbs    - Start everything (double-click this!)
+  STOP.vbs     - Stop all servers
+  README.md    - Full documentation
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Enjoy creating beautiful diagrams! 🎉

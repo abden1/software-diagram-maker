@@ -1,0 +1,5 @@
+flask==3.0.0
+flask-cors==4.0.0
+llama-cpp-python==0.2.90
+requests==2.31.0
+playwright==1.48.0
